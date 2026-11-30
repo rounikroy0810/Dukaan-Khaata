@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dukaan Khata</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><h1>दुकान खाता</h1><p>Dukaan Khata · bolo, khata ho jayega</p></header>
+<section id="voice">
+  <button id="mic" aria-label="Bolo">🎤<span>Bolo</span></button>
+  <div class="row"><select id="lang" aria-label="Bhasha"><option value="en-IN">English (India)</option><option value="hi-IN">Hindi</option></select></div>
+  <div class="row"><input id="txt" placeholder="Wispr Flow ya keyboard mic se bolo, phir Enter" autofocus autocomplete="off"><button id="go">Bhejo</button></div>
+  <p class="hint">Jaise: "Ramesh ko 200 ka udhaar diya" · "Sita ne 500 wapas kiye" · "Ramesh ka kitna baaki hai"<br>Stock: "Bhajan atta ka new stock aaya hai 90 kg" · "Bhajan atta ka price update kar do 370 for 10 kg"</p>
+  <div id="msg" class="card" hidden></div>
+  <div id="confirm" class="card" hidden><p id="cq"></p><div class="row"><button id="yes">Haan</button><button id="no" class="alt">Nahi</button></div></div>
+</section>
+<section><h2>Khata (sabse zyada baaki pehle)</h2><div id="ledger"></div></section>
+<section><h2>Stock aur rate</h2><div id="stock"></div></section>
+<section><h2>Kharid ka record (kisne, kab, kya)</h2><input id="hf" placeholder="Naam se dhundo" autocomplete="off"><div id="history"></div></section>
+<section><h2>Aaj ka hisaab</h2><div id="summary" class="card"></div><button id="speakSum" class="alt">Bolke batao</button></section>
+<section><h2>Backup</h2><p class="hint">Data is phone me save hai. Regular backup lein.</p>
+<div class="row"><button id="exp" class="alt">Export</button><button id="imp" class="alt">Import</button><input type="file" id="file" accept=".json" hidden></div></section>
+</main><script src="app.js"></script></body></html>
